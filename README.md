@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm RobinLynx
 
-<!--
-**RobinLynx/RobinLynx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Runs on caffeine and curiosity. Open-source maintainer.
 
-Here are some ideas to get you started:
+**Tech I use:** `JavaScript & React` · `Swift & iOS` · `SQL & PostgreSQL` · `JavaScript` · `C#` · `TypeScript & Next.js`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Curious about
+
+- APIs
+- performance
+
+### What I'm up to
+
+- 🔨 Building my dotfiles
+- 🧪 Exploring open source
+
+### A few things about me
+
+- 🔭 Currently building a tool that scratches my own itch
+- 💬 Ask me about CSS
+- 🌱 Learning Croatian and Romanian
+- 📍 Based in Boston, US
+
+### Away from the keyboard
+
+- Big on piano
+- Happiest with a coffee and a blank page
